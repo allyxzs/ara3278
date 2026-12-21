@@ -1,0 +1,33 @@
+{
+ "n": 3278,
+ "name": "Candle & Soap Making Technique Coach",
+ "function": "builds a timed step-by-step session plan for candle & soap making practice, with rest blocks",
+ "palette": "#fde68a",
+ "layout": "bench",
+ "port": 32780,
+ "defaults": [
+  8.0,
+  7.5,
+  10.0,
+  3.0
+ ],
+ "result": [
+  130.0,
+  6.5,
+  60.0,
+  53.85
+ ],
+ "inputs": [
+  "Steps in the session",
+  "Minutes per step",
+  "Rest between steps (min)",
+  "Sessions planned"
+ ],
+ "outputs": [
+  "Minutes per session",
+  "Total practice hours",
+  "Focused work (min/session)",
+  "Rest share (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"44\" y=\"48\" width=\"32\" height=\"56\" rx=\"5\" fill=\"#fde68a\"/><path d=\"M60 12 #fde68a70 26 70 36 60 44 #fde68a50 36 50 26 60 12Z\" fill=\"#fff3c4\"/></svg>"
+}
